@@ -11,36 +11,44 @@ Source: https://pawelgrzybek.com/siema/
 
 ### Lightgallery.js
 Full featured javascript lightbox gallery, No dependencies.
+
 Source: https://sachinchoolur.github.io/lightgallery.js/
 
 ### Viewerjs
 Javascript image viewer
+
 Source: https://github.com/fengyuanchen/viewerjs
 
 # Popups
 
 ### Zoom.js
 Medium's Image Zoom (no dependencies, IE 10+)
+
 Source: https://github.com/nishanths/zoom.js
 
 # Others
 
 ### iTyped
 Dead simple Animated typing, with no dependencies.
+
 Source: https://github.com/luisvinicius167/ityped
 
 ### Flex Datalist
 Autocomplete plugin with support for <datalist>
+
 Source: http://projects.sergiodinislopes.pt/flexdatalist/
 
 ### Emmiter
 Tiny ~200b functional event emitter / pubsub
+
 Source: https://www.npmjs.com/package/mitt
 
 ### ScrollMovement: 
 A simple and fast API to monitor elements as you scroll
+
 Source: https://github.com/stutrek/scrollMonitor
 
 ### Pull to refresh
 A small, but powerful Javascript library crafted to power your webapp's pull to refresh feature.
+
 Source: https://www.boxfactura.com/pulltorefresh.js/
