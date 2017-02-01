@@ -20,6 +20,12 @@ Javascript image viewer
 
 Source: https://github.com/fengyuanchen/viewerjs
 
+### Avalonbox
+A simple lightbox solution in vanilla JS.  
+Muy sencilla de utilizar. Se utiliza con los import de ES6.
+
+Source: https://nafta7.github.io/avalonbox/
+
 # Popups
 
 ### Zoom.js
