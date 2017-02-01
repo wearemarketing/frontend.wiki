@@ -10,7 +10,7 @@ Source: https://pawelgrzybek.com/siema/
 # Galleries
 
 ### Lightgallery.js
-Full featured javascript lightbox gallery, No dependencies.
+Full featured javascript lightbox gallery, No dependencies.  
 Cuesta utilizarla. No funciona con los imports de ES6.
 
 Source: https://sachinchoolur.github.io/lightgallery.js/
