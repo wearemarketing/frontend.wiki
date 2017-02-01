@@ -24,7 +24,7 @@ Source: https://github.com/fengyuanchen/viewerjs
 
 ### Zoom.js
 Medium's Image Zoom (no dependencies, IE 10+)  
-Difícil de hacer funcional. Parece ser que si no la importas desde una etiqueta script, no funciona correctamente. 
+Difícil de hacer funcionar. Parece ser que si no la importas desde una etiqueta script, no funciona correctamente. 
 
 Source: https://github.com/nishanths/zoom.js
 
