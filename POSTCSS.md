@@ -2,7 +2,7 @@ We use postCSS to transform our CSS into an optimized output thanks to multiple 
 
 The purpose is to be closer of the W3C specs, just removing all unnecessary plugins as time goes on and the functionalities are approved and used by browsers, so the postCSS configuration file will be in constant change..
 
-### Configuration ###
+## Configuration ##
 All configuration (folder routes, browsers, etc..) must be set in `package.json` file and loaded into the `gulpfile.js`.
 
 All plugins must be appended into a "processors" array:
@@ -22,8 +22,6 @@ So it can be called from a gulp task:
         .pipe(postcss(processors))
         .pipe(gulp.dest(config.webAssets + 'css/'));
     })
-
-***
 
 ## Plugins ##
 ### [gulp-postcss](https://github.com/postcss/gulp-postcss) ###
