@@ -113,4 +113,22 @@ And mixed with postcss-custom-media plugin:
     @media (--only-tablet) {
         /* All media queries between 480px and 768px */
     }
+
+### [postcss-for](https://github.com/antyakushev/postcss-for):
+Enables for-loop syntax in CSS
+
+    @for $i from 1 to 3 {
+       .b-$i { width: $(i)px; }
+    }
+
+### [postcss-color-function](https://github.com/postcss/postcss-color-function):
+Transforms W3C CSS color function to more compatible CSS. List of color adjusts [here](https://github.com/postcss/postcss-color-function#list-of-color-adjuster).
+
+    .div {
+        color: color(red a(10%));
+
+        background-color: color(red lightness(50%)); /* == color(red l(50%)); */
+
+        border-color: color(hsla(125, 50%, 50%, .4) saturation(+ 10%) w(- 20%));
+    }
 ***
