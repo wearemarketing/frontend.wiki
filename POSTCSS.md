@@ -5,6 +5,24 @@ The purpose is to be closer of the W3C specs, just removing all unnecessary plug
 ### Configuration ###
 All configuration (folder routes, browsers, etc..) must be set in `package.json` file and loaded into the `gulpfile.js`.
 
+All plugins must be appended into a "processors" array:
+
+    var processors = [
+        require('postcss-plugin'),
+        require('postcss-plugin'),
+        require('postcss-plugin')({
+            option: value
+        })
+    ]
+
+So it can be called from a gulp task:
+
+    gulp.task('css', function() {
+    return gulp.src(config.frontend + 'styles/*.css')
+        .pipe(postcss(processors))
+        .pipe(gulp.dest(config.webAssets + 'css/'));
+    })
+
 ***
 
 ## Plugins ##
