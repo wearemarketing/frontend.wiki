@@ -7,15 +7,15 @@ All configuration (folder routes, browsers, etc..) must be set in `package.json`
 
 All plugins must be appended into a "processors" array:
 
-    var plugin01 = require('postcss-plugin01');
-    var plugin02 = require('postcss-plugin02');
+    var plugin01 = require('postcss-plugin01'),
+        plugin02 = require('postcss-plugin02');
    
     var processors = [
         plugin01,
         plugin02({
             option: value
         })
-    ]
+    ];
 
 So it can be called from a gulp task:
 
