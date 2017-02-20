@@ -1,0 +1,15 @@
+# POSTCSS #
+
+We use postCSS to transform our CSS into an optimized output thanks to multiple plugins. Thanks to this, we don't need preprocessors like SASS anymore.
+
+The purpose is to be closer of the W3C specs, just removing all unnecessary plugins as time goes on and the functionalities are approved and used by browsers, so the postCSS configuration file will be in constant change..
+
+### Configuration ###
+All configuration (folder routes, browsers, etc..) must be set in `package.json` file and loaded into the `gulpfile.js`.
+
+
+### Plugins ###
+* gulp-postcss ([github](https://github.com/postcss/gulp-postcss)): The Gulp build of postcss
+* autoprefixer ([guthub](https://github.com/postcss/autoprefixer): A CSS rule parser using values from [caniuse.com](http://caniuse.com).
+    Automatic. Gulp pipes it at the end of the process.
+* postcss-import ([github](https://github.com/postcss/postcss-import): Imports css modules from root, mode_modules and other custom directories.
