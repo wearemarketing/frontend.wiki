@@ -75,4 +75,42 @@ Just in case we need something more complex than an `@apply` set (like using var
         background: url(youtube.png);
     }
 
+### [postcss-nested](https://github.com/postcss/postcss-nested) ###
+Unwraps nested rules like how Sass does it. `&` is always needed.
+
+    .div {
+        color: yellow;
+
+        &.is-red {
+            color: red;
+        }
+
+        .container & {
+            padding: 0 20px;
+        }
+    }
+
+### [postcss-custom-media](https://github.com/postcss/postcss-custom-media) ###
+Transforms W3C CSS Custom Media Queries to more compatible CSS.
+
+    @custom-media --small-viewport (max-width: 30em);
+
+    @media (--small-viewport) {
+       /* styles for small viewport */
+    }
+
+### [postcss-minmax](https://github.com/postcss/postcss-media-minmax)
+Writes simple, more intuitive media queries.
+
+    @media screen and (480px < width <= 768px) {
+        /* All media queries between 480px and 768px */
+    }
+
+And mixed with postcss-custom-media plugin:
+
+    @custom-media --only-tablet (480px < width <= 768px);
+
+    @media (--only-tablet) {
+        /* All media queries between 480px and 768px */
+    }
 ***
