@@ -6,8 +6,9 @@ The purpose is to be closer of the W3C specs, just removing all unnecessary plug
 All configuration (folder routes, browsers, etc..) must be set in `package.json` file and loaded into the `gulpfile.js`.
 
 All plugins must be appended into a "processors" array:
-   var plugin01 = require('postcss-plugin01');
-   var plugin02 = require('postcss-plugin02');
+
+    var plugin01 = require('postcss-plugin01');
+    var plugin02 = require('postcss-plugin02');
    
     var processors = [
         plugin01,
