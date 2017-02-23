@@ -106,8 +106,7 @@ Just in case we need something more complex than an `@apply` set (like using var
 ```
 
 ### [postcss-nested](https://github.com/postcss/postcss-nested) ###
-Unwraps nested rules like how Sass does it. `&` is always needed.
-
+Unwraps nested rules like how Sass does it. `&` is always needed.  
 
 ```css
 .div {
@@ -120,6 +119,28 @@ Unwraps nested rules like how Sass does it. `&` is always needed.
     .container & {
         padding: 0 20px;
     }
+}
+```
+
+Be careful about nesting selectors to universal selector, since if it hasn't any rule defined, it will be ignored.
+So instead of 
+
+```css
+* {
+    &:before,
+    &:after {
+        box-sizing: border-box;
+    }
+}
+```
+
+we must write
+
+```css
+*,
+*:before,
+*:after {
+    box-sizing: border-box;
 }
 ```
 
