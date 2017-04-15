@@ -60,3 +60,24 @@ Source: https://github.com/stutrek/scrollMonitor
 A small, but powerful Javascript library crafted to power your webapp's pull to refresh feature.
 
 Source: https://www.boxfactura.com/pulltorefresh.js/
+
+### Conversational Form
+An open-source framework to turn web forms into conversations.
+
+Source: https://medium.com/conversational-interfaces/introducing-the-conversational-form-c3166eb2ee2f
+Demo: https://space10-community.github.io/conversational-form/
+
+### Gotem
+Copy to clipboard for modern browsers in less than 1kb.
+
+Source: https://github.com/callmecavs/gotem
+
+### Tippy
+A lightweight, pure JavaScript tooltip library.
+
+Source: https://atomiks.github.io/tippyjs/
+
+### Barba.js
+Create badass, fluid and smooth transition between your website's pages.
+
+Source: https://github.com/luruke/barba.js
