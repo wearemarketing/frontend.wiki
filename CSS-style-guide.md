@@ -5,9 +5,9 @@
 
 
 # HTML
-## General formatting
+## Format
 * Avoid trailing slashes in self-closing elements. For example, `<br>`, `<hr>`, `<img>`, and `<input>`.
-* Use soft-tabs with a four space indent.
+* Use soft-tabs with a four space indent. Don't mix spaces and tabs!
 * Use always semantic tags (`<ul>` or `<header>` over `<div>`). When possible, avoid superfluous parent elements when writing HTML. See example: 
 ```twig
 {# MEH #}
@@ -30,7 +30,7 @@
 * Lean towards radio or checkbox lists instead of select menus.
 
 # CSS
-## General formatting
+## Format
 * Use soft-tabs with a four space indent.
 * Put spaces after `:` in property declarations.
 * Put spaces before `{` in rule declarations.
@@ -39,6 +39,7 @@
 * Place closing braces of declaration blocks on a new line.
 * Each declaration should appear on its own line for more accurate error reporting.
 * Add an empty line at the end of the file.
+* Use one level of indentation for each declaration.
 Example:
 
 ```CSS
@@ -55,3 +56,8 @@ Example:
 }
 ```
 
+## Formatting
+* Use hex color codes `#000` unless using `rgba()` in raw CSS (SCSS’ rgba() function is overloaded to accept hex colors as a param, e.g., rgba(#000, .5)).
+* Use `//` for comment blocks (instead of `/* */`).
+* Avoid specifying units for zero values, e.g., margin: 0; instead of margin: 0px;.
+* Strive to limit use of shorthand declarations to instances where you must explicitly set all the available values.
