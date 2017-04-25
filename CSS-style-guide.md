@@ -1,9 +1,13 @@
-# HTML
-## General formatting
+# GLOBAL STYLES
 * Keep your code readable and understandable. All code should look like a single person typed it.
 * If in doubt when deciding upon a style use existing common patterns.
-* Use soft-tabs with a four space indent.
+* You found something that is not in our style guide? Discuss it with your colleagues and add it below so everybody can take advantage!
+
+
+# HTML
+## General formatting
 * Avoid trailing slashes in self-closing elements. For example, `<br>`, `<hr>`, `<img>`, and `<input>`.
+* Use soft-tabs with a four space indent.
 * Use always semantic tags (`<ul>` or `<header>` over `<div>`). When possible, avoid superfluous parent elements when writing HTML. See example: 
 ```twig
 {# MEH #}
@@ -24,3 +28,28 @@
 
 ## Forms
 * Lean towards radio or checkbox lists instead of select menus.
+
+# CSS
+## General formatting
+* Use soft-tabs with a four space indent.
+* Put spaces after : in property declarations.
+* Put spaces before { in rule declarations.
+* Put line breaks between rulesets.
+* When grouping selectors, keep individual selectors to a single line.
+* Place closing braces of declaration blocks on a new line.
+* Each declaration should appear on its own line for more accurate error reporting.
+
+```CSS
+.camper-item,
+.camper-offer {
+    display: flex;
+    flex-flow: row wrap;
+    background: #fff;
+}
+
+.camper-item--header {
+    padding: 20px 0;
+    border-bottom: 2px solid red;
+}
+```
+
