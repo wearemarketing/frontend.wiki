@@ -21,7 +21,7 @@
 
 ## Comments
 * Never leave comments in code. If you need to remove a chunk of code delete it, you can recover it later using GIT.
-* One exception is when you need to describe a task to be completed by a backend. In that case highlight todos by using the keyword TODO only and append action items after a colon as in TODO: _action item._
+* One exception is when you need to describe a task to be completed by a backend. In that case highlight todos by using the keyword TODO only and append action items after a colon as in `TODO: action item`.
 ```twig
 {# TODO: add dynamic url to link #}
 ```
@@ -32,12 +32,14 @@
 # CSS
 ## General formatting
 * Use soft-tabs with a four space indent.
-* Put spaces after : in property declarations.
-* Put spaces before { in rule declarations.
+* Put spaces after `:` in property declarations.
+* Put spaces before `{` in rule declarations.
 * Put line breaks between rulesets.
 * When grouping selectors, keep individual selectors to a single line.
 * Place closing braces of declaration blocks on a new line.
 * Each declaration should appear on its own line for more accurate error reporting.
+* Add an empty line at the end of the file.
+Example:
 
 ```CSS
 .camper-item,
