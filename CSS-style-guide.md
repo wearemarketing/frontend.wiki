@@ -1,7 +1,7 @@
 # HTML
 ## General formatting
 * Use soft-tabs with a four space indent.
-* Use always semantic tags (<ul> over <div>). When possible, try to avoid extra divs.
+* Use always semantic tags (&lt;ul&gt; over &lt;div&gt;). When possible, try to avoid extra divs.
 ```html
 <!-- BAD -->
 <div class="footer-link">
