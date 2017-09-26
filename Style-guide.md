@@ -63,3 +63,4 @@ Example:
 * Use `//` for comment blocks (instead of `/* */`).
 * Where allowed, avoid units for zero values, example: `margin: 0;` instead of `margin: 0px;`.
 * Use shorthand declarations to instances where you must explicitly set all the available values.
+* Avoid unnecessary zeros in decimal values, example: `line-height: .1;` instead of `line-height: 0.10;`.
