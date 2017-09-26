@@ -78,3 +78,9 @@ Para loguearse:
 ```
 $ npm login
 ```
+
+En el caso de que se desloguee podemos usar el siguiente comando
+
+```
+ $ npm set always-auth true
+```
