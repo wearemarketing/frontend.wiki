@@ -92,34 +92,37 @@ En el caso de que se desloguee podemos usar el siguiente comando
 
 ### Getting Started
 
-Installation
-Command Line
-Understand the configuration file
-Setting up uplinks
-Packages Access
-Enable Notifications
-Authorization and access
-Logs
-Configure the Web
-Advanced Configurations
+[Installation](https://github.com/verdaccio/verdaccio/blob/master/wiki/install.md)
+[Command Line](https://github.com/verdaccio/verdaccio/blob/master/wiki/cli.md)
+[Understand the configuration file](https://github.com/verdaccio/verdaccio/blob/master/wiki/config.md)
+[Setting up uplinks](https://github.com/verdaccio/verdaccio/blob/master/wiki/uplinks.md)
+[Packages Access](https://github.com/verdaccio/verdaccio/blob/master/wiki/packages.md)
+[Enable Notifications](https://github.com/verdaccio/verdaccio/blob/master/wiki/notifications.md)
+[Authorization and access](https://github.com/verdaccio/verdaccio/blob/master/wiki/auth.md)
+[Logs](https://github.com/verdaccio/verdaccio/blob/master/wiki/logger.md)
+[Configure the Web](https://github.com/verdaccio/verdaccio/blob/master/wiki/web.md)
 
-SSL Certificates
-Installing Plugins
-Servers
 
-Advanced Server Configuration
-Reverse Proxy
-Windows Configurations
+### Advanced Configurations
 
-Installing As a Windows Service
-Installing on IIS server
-DevOps
+[SSL Certificates](https://github.com/verdaccio/verdaccio/blob/master/wiki/ssl.md)
+[Installing Plugins](https://github.com/verdaccio/verdaccio/blob/master/wiki/plugins.md)
 
-Ansible
-Docker
-Recipes
 
-Learn how to protect your packages
+### Servers
+
+[Advanced Server Configuration](https://github.com/verdaccio/verdaccio/blob/master/wiki/server.md)
+[Reverse Proxy](https://github.com/verdaccio/verdaccio/blob/master/wiki/reverse-proxy.md)
+
+### DevOps
+
+[Ansible](https://github.com/verdaccio/verdaccio/blob/master/wiki/ansible.md)
+[Docker](https://github.com/verdaccio/verdaccio/blob/master/wiki/docker.md)
+
+
+### Recipes
+
+[Learn how to protect your packages](https://github.com/verdaccio/verdaccio/blob/master/wiki/recipes/protect-your-dependencies.md)
 
 
 # Información extra
