@@ -90,7 +90,7 @@ En el caso de que se desloguee podemos usar el siguiente comando
 
 # Documentación expandida original
 
-Getting Started
+### Getting Started
 
 Installation
 Command Line
