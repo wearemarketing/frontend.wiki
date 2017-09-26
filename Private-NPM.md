@@ -65,3 +65,16 @@ Para volver a la configuración por defecto:
 $ npm set registry "http://registry.npmjs.org"
 ```
 
+# Crear usuario
+
+Para poder acceder debemos crear un usuario.
+
+```
+$ npm adduser --registry http://localhost:4873
+```
+
+Para loguearse:
+
+```
+$ npm login
+```
