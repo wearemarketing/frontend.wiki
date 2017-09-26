@@ -136,3 +136,6 @@ En el caso de que se desloguee podemos usar el siguiente comando
 * [Documentación original del paquete](https://github.com/verdaccio/verdaccio/tree/master/wiki)
 * [git de Sinopia, el paquete original](https://github.com/rlidwka/sinopia#using-private-packages)
 * [Tutorial de configuración de Sinopia](http://resolvethis.com/how-to-setup-a-private-npm-repository-with-sinopia/)
+* [Tutorial de configuración de Sinopia II](https://www.robinhermans.net/hosting-a-private-npm-registry-using-sinopia/)
+* [alternativa a estudiar I](https://github.com/mbrevoort/node-reggie)
+* [alternativa a estudiar II](https://github.com/krakenjs/kappa)
