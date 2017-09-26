@@ -22,7 +22,7 @@ El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). `Verdaccio` es u
 `Verdaccio` tiene que instalarse globalmente. Puede instalarse con `npm`:
 
 ```
-$ npm install -g npm
+$ npm install --global verdaccio
 ```
 
 o con `yarn`:
@@ -49,3 +49,20 @@ $ verdaccio
 ```
 
 Para más información visitar la sección del [cli del paquete](https://github.com/verdaccio/verdaccio/blob/master/wiki/docker.md).
+
+
+# Configuración
+
+Para poder usar este servicio hay que cambiar de la configuración el registro remoto de paquetes.
+
+```
+$ npm set registry http://localhost:4873/
+```
+
+Para volver a la configuración por defecto:
+
+```
+	
+$ npm set registry "http://registry.npmjs.org"
+```
+
