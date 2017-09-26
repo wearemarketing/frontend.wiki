@@ -84,3 +84,48 @@ En el caso de que se desloguee podemos usar el siguiente comando
 ```
  $ npm set always-auth true
 ```
+
+
+
+
+# Documentación expandida original
+
+Getting Started
+
+Installation
+Command Line
+Understand the configuration file
+Setting up uplinks
+Packages Access
+Enable Notifications
+Authorization and access
+Logs
+Configure the Web
+Advanced Configurations
+
+SSL Certificates
+Installing Plugins
+Servers
+
+Advanced Server Configuration
+Reverse Proxy
+Windows Configurations
+
+Installing As a Windows Service
+Installing on IIS server
+DevOps
+
+Ansible
+Docker
+Recipes
+
+Learn how to protect your packages
+
+
+# Información extra
+
+* [Web del paquete](http://www.verdaccio.org/)
+* [git del paquete con info resumen](https://github.com/verdaccio/verdaccio)
+* [Documentación original del paquete](https://github.com/verdaccio/verdaccio/tree/master/wiki)
+* [git de Sinopia, el paquete original](https://github.com/rlidwka/sinopia#using-private-packages)
+* [Tutorial de configuración de Sinopia](http://resolvethis.com/how-to-setup-a-private-npm-repository-with-sinopia/)
