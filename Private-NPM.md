@@ -62,7 +62,6 @@ $ npm set registry http://localhost:4873/
 Para volver a la configuración por defecto:
 
 ```
-	
 $ npm set registry "http://registry.npmjs.org"
 ```
 
