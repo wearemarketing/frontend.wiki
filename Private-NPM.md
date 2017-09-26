@@ -21,18 +21,24 @@ El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). `Verdaccio` es u
 
 `Verdaccio` tiene que instalarse globalmente. Puede instalarse con `npm`:
 
-`$ npm install -g npm`
+```
+$ npm install -g npm
+```
 
 o con `yarn`:
 
-`$ yarn global add verdaccio`
+```
+$ yarn global add verdaccio
+```
 
 
 ## Uso
 
 Para activar el servicio, hay que lanzar el comando:
 
-`$ verdaccio`
+```
+$ verdaccio
+```
 
 Este comando nos devolverá el path al archivo de configuración y el url para entrar a la web donde buscar los paquetes.
 
