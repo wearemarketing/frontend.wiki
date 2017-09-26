@@ -36,8 +36,8 @@ Para activar el servicio, hay que lanzar el comando:
 
 Este comando nos devolverá el path al archivo de configuración y el url para entrar a la web donde buscar los paquetes.
 
-`$ verdaccio`
-`warn --- config file  - /Users/diego/.config/verdaccio/config.yaml`
-`warn --- http address - http://localhost:4873/ - verdaccio/2.4.0`
+`$ verdaccio
+warn --- config file  - /Users/diego/.config/verdaccio/config.yaml
+warn --- http address - http://localhost:4873/ - verdaccio/2.4.0`
 
 Para más información visitar la sección del [cli del paquete](https://github.com/verdaccio/verdaccio/blob/master/wiki/docker.md).
