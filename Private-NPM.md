@@ -1,6 +1,6 @@
-## Paquete
+# Paquete
 
-El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). Verdaccio es un fork de sinopia. Este paquete sirve para crear un proxy para el registro de paquetes privados de ppm, tanto en local como en un servidor privado.
+El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). `Verdaccio` es un fork de `sinopia`. Este paquete sirve para crear un proxy para el registro de paquetes privados de ppm, tanto en local como en un servidor privado.
 
 
 ## Puntos fuertes
@@ -9,18 +9,33 @@ El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). Verdaccio es un 
 * Prometen soporte y ayuda a largo plazo. Heredan sinopia y son bastante activos ( chat room en gitter, responden en GitHub…)
 * Compatible con Yarn, docker, ansible, puppet, etc.
 
-## Instalación
+# Instalación
 
-### Prerequisites
+## Prerequisites
 
 * Node higher than 4.6.1
 * npm or yarn
 
 
-### Instalando el CLI
+## Instalando el CLI
+
+`Verdaccio` tiene que instalarse globalmente. Puede instalarse con `npm`:
 
 `$ npm install -g npm`
 
-o
+o con `yarn`:
 
 `$ yarn global add verdaccio`
+
+
+## Uso
+
+Para activar el servicio, hay que lanzar el comando:
+
+`$ verdaccio`
+
+Este comando nos devolverá el path al archivo de configuración y el url para entrar a la web donde buscar los paquetes.
+
+`$ verdaccio`
+ `warn --- config file  - /Users/diego/.config/verdaccio/config.yaml`
+ `warn --- http address - http://localhost:4873/ - verdaccio/2.4.0`
