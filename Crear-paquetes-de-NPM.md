@@ -34,3 +34,29 @@ $ npm init
 ```
 
 Nos empezará a preguntar bastantes cosas que debemos ir contestando. Como mínimo tenemos que definir el `nombre` y la `versión`, también es recomendable definir el campo `main`, que apunta al js final. 
+
+
+
+## Actualizar un paquete
+
+Para actualizar un paquete, lo que tenemos que hacer es actualizar el número de versión y luego volver a publicar.
+
+```
+$ npm version <new_version>
+$ npm publish
+```
+
+## Usar tags
+
+Para añadir una versión especifica a alguno de tus paquetes puedes usar: 
+
+```
+npm dist-tag add <pkg>@<version> [<tag>]
+```
+
+Por defecto `npm publish` taguea los paquetes con **latest**. Para añadir un tag especifico podemos usar:
+
+```
+$ npm publish --tag <tag>
+```
+ 
