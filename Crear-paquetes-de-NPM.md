@@ -1,4 +1,4 @@
-# Configuración inicial
+# Configuración previa
 
 Partimos del supuesto de que ya tenemos creado un [repo de git](https://bitbucket.org/wearemarketing/) y [configurado el servidor privado de npm](https://github.com/wearemarketing/frontend/wiki/Private-NPM). Es importante que el `registry` enfoque a nuestro servidor privado.
 
@@ -20,3 +20,17 @@ Si no estamos logueados en nuestro servidor de npm, tenemos que loguearnos con n
 $ npm login
 ```
 
+
+# Gestionar un paquete
+
+Una vez configurado todo podemos entrar en materia.
+
+## Inicializar un nuevo paquete
+
+Cuando creamos un nuevo módulo, lo primero que queremos hacer es crear nuestro archivo `package.json`. 
+
+```
+$ npm init
+```
+
+Nos empezará a preguntar bastantes cosas que debemos ir contestando. Como mínimo tenemos que definir el `nombre` y la `versión`, también es recomendable definir el campo `main`, que apunta al js final. 
