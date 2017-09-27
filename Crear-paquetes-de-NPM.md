@@ -51,7 +51,7 @@ $ npm publish
 Para añadir una versión especifica a alguno de tus paquetes puedes usar: 
 
 ```
-npm dist-tag add <pkg>@<version> [<tag>]
+$ npm dist-tag add <pkg>@<version> [<tag>]
 ```
 
 Por defecto `npm publish` taguea los paquetes con **latest**. Para añadir un tag especifico podemos usar:
