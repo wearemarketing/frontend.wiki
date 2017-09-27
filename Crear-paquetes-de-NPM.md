@@ -59,4 +59,16 @@ Por defecto `npm publish` taguea los paquetes con **latest**. Para añadir un ta
 ```
 $ npm publish --tag <tag>
 ```
+
+
+***
+
+# Documentación extra
+
+* https://docs.npmjs.com/cli/init
+* https://docs.npmjs.com/getting-started/creating-node-modules
+* https://docs.npmjs.com/getting-started/publishing-npm-packages
+* https://docs.npmjs.com/getting-started/using-tags
+* https://medium.com/@jdaudier/how-to-create-and-publish-your-first-node-js-module-444e7585b738
+* https://quickleft.com/blog/creating-and-publishing-a-node-js-module/
  
