@@ -37,6 +37,15 @@ Nos empezará a preguntar bastantes cosas que debemos ir contestando. Como míni
 
 
 
+## Publicar un paquete
+
+Para publicar un paquete, tenemos que lanzar el siguiente comando:
+
+```
+$ npm publish
+```
+
+
 ## Actualizar un paquete
 
 Para actualizar un paquete, lo que tenemos que hacer es actualizar el número de versión y luego volver a publicar.
