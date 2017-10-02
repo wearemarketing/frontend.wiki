@@ -9,7 +9,7 @@ El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). `Verdaccio` es u
 * Prometen soporte y ayuda a largo plazo. Heredan sinopia y son bastante activos ( chat room en gitter, responden en GitHub…)
 * Compatible con Yarn, docker, ansible, puppet, etc.
 
-# Instalación
+# Instalación en local
 
 ## Prerequisites
 
