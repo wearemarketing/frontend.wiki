@@ -49,7 +49,16 @@ En el caso de que se desloguee podemos usar el siguiente comando
 
 
 
+***
 
+# FAQS
+
+### El servidor está caido (no puedo ver la interfaz gráfica)
+Tendremos que entrar en el ssh y ejecutar `$ verdaccio`. Posiblemente aún no está lanzado el comando bien en el servidor para que no caiga.
+
+
+
+***
 
 # Instalación en local
 
