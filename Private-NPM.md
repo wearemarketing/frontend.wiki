@@ -9,6 +9,48 @@ El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). `Verdaccio` es u
 * Prometen soporte y ayuda a largo plazo. Heredan sinopia y son bastante activos ( chat room en gitter, responden en GitHub…)
 * Compatible con Yarn, docker, ansible, puppet, etc.
 
+
+
+
+# Configuración
+
+Para poder usar este servicio hay que cambiar de la configuración el registro remoto de paquetes.
+
+```
+$ npm set registry http://wampkg.wamdev.net:4873/
+```
+
+Para volver a la configuración por defecto:
+
+```
+$ npm set registry "http://registry.npmjs.org"
+```
+
+# Crear usuario
+
+Para poder acceder debemos crear un usuario.
+
+```
+$ npm adduser --registry http://wampkg.wamdev.net:4873/
+```
+
+Para loguearse:
+
+```
+$ npm login
+```
+
+En el caso de que se desloguee podemos usar el siguiente comando
+
+```
+ $ npm set always-auth true
+```
+
+
+
+
+
+
 # Instalación en local
 
 ## Prerequisites
@@ -51,39 +93,6 @@ $ verdaccio
 Para más información visitar la sección del [cli del paquete](https://github.com/verdaccio/verdaccio/blob/master/wiki/docker.md).
 
 
-# Configuración
-
-Para poder usar este servicio hay que cambiar de la configuración el registro remoto de paquetes.
-
-```
-$ npm set registry http://localhost:4873/
-```
-
-Para volver a la configuración por defecto:
-
-```
-$ npm set registry "http://registry.npmjs.org"
-```
-
-# Crear usuario
-
-Para poder acceder debemos crear un usuario.
-
-```
-$ npm adduser --registry http://localhost:4873
-```
-
-Para loguearse:
-
-```
-$ npm login
-```
-
-En el caso de que se desloguee podemos usar el siguiente comando
-
-```
- $ npm set always-auth true
-```
 
 
 
