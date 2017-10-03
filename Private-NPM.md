@@ -1,18 +1,26 @@
-# Paquete
+# Private NPM
+
+En este documento hablamos sobre como poder configurar nuestra máquina para trabajar con nuestro servidor privado de NPM <http://wampkg.wamdev.net:4873/> y todo lo relativo a su instalación y manejo.     
+
+<br><br>
+
+
+
+## Paquete
 
 El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). `Verdaccio` es un fork de `sinopia`. Este paquete sirve para crear un proxy para el registro de paquetes privados de ppm, tanto en local como en un servidor privado.
 
 
-## Puntos fuertes
+### Puntos fuertes
 
 * Ligero, gratis y sin necesidad de licencias.
 * Prometen soporte y ayuda a largo plazo. Heredan sinopia y son bastante activos ( chat room en gitter, responden en GitHub…)
 * Compatible con Yarn, docker, ansible, puppet, etc.
 
+<br>
 
 
-
-# Configuración
+## Configuración
 
 Para poder usar este servicio hay que cambiar de la configuración el registro remoto de paquetes.
 
@@ -26,7 +34,11 @@ Para volver a la configuración por defecto:
 $ npm set registry "http://registry.npmjs.org"
 ```
 
-# Crear usuario
+<br>
+
+
+
+## Crear usuario
 
 Para poder acceder debemos crear un usuario.
 
@@ -46,29 +58,35 @@ En el caso de que se desloguee podemos usar el siguiente comando
  $ npm set always-auth true
 ```
 
+<br>
+<br>
 
 
 
 ***
 
-# FAQS
+## FAQS
 
 ### El servidor está caido (no puedo ver la interfaz gráfica)
 Tendremos que entrar en el ssh y ejecutar `$ verdaccio`. Posiblemente aún no está lanzado el comando bien en el servidor para que no caiga.
 
 
+<br>
+<br>
 
 ***
 
-# Instalación en local
+## Instalación en local
 
-## Prerequisites
+### Prerequisites
 
 * Node higher than 4.6.1
 * npm or yarn
 
+<br>
 
-## Instalando el CLI
+
+### Instalando el CLI
 
 `Verdaccio` tiene que instalarse globalmente. Puede instalarse con `npm`:
 
@@ -82,8 +100,10 @@ o con `yarn`:
 $ yarn global add verdaccio
 ```
 
+<br>
 
-## Uso
+
+### Uso
 
 Para activar el servicio, hay que lanzar el comando:
 
@@ -103,6 +123,8 @@ Para más información visitar la sección del [cli del paquete](https://github.
 
 
 
+<br>
+<br>
 
 
 
@@ -134,6 +156,7 @@ Para más información visitar la sección del [cli del paquete](https://github.
 * [Advanced Server Configuration](https://github.com/verdaccio/verdaccio/blob/master/wiki/server.md)
 * [Reverse Proxy](https://github.com/verdaccio/verdaccio/blob/master/wiki/reverse-proxy.md)
 
+
 ### DevOps
 
 * [Ansible](https://github.com/verdaccio/verdaccio/blob/master/wiki/ansible.md)
@@ -143,6 +166,8 @@ Para más información visitar la sección del [cli del paquete](https://github.
 ### Recipes
 
 * [Learn how to protect your packages](https://github.com/verdaccio/verdaccio/blob/master/wiki/recipes/protect-your-dependencies.md)
+<br>
+<br>
 
 
 ***
