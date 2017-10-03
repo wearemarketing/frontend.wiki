@@ -14,4 +14,5 @@
 
 ## Others
 
+* [oh-my-zsh Cheatsheet](https://github.com/wearemarketing/frontend/wiki/ohmyzsh-Cheatsheet)
 * [Usefull commands](https://github.com/wearemarketing/frontend/wiki/Usefull-commands)
