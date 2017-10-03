@@ -23,13 +23,13 @@ El paquete propuesto es [Verdaccio](http://www.verdaccio.org/). `Verdaccio` es u
 
 Para poder usar este servicio hay que cambiar de la configuración el registro remoto de paquetes.
 
-```
+```sh
 $ npm set registry http://wampkg.wamdev.net:4873/
 ```
 
 Para volver a la configuración por defecto:
 
-```
+```sh
 $ npm set registry "http://registry.npmjs.org"
 ```
 
@@ -41,19 +41,19 @@ $ npm set registry "http://registry.npmjs.org"
 
 Para poder acceder debemos crear un usuario.
 
-```
+```sh
 $ npm adduser --registry http://wampkg.wamdev.net:4873/
 ```
 
 Para loguearse:
 
-```
+```sh
 $ npm login
 ```
 
 En el caso de que se desloguee podemos usar el siguiente comando
 
-```
+```sh
  $ npm set always-auth true
 ```
 
@@ -89,13 +89,13 @@ Tendremos que entrar en el ssh y ejecutar `$ verdaccio`. Posiblemente aún no es
 
 `Verdaccio` tiene que instalarse globalmente. Puede instalarse con `npm`:
 
-```
+```sh
 $ npm install --global verdaccio
 ```
 
 o con `yarn`:
 
-```
+```sh
 $ yarn global add verdaccio
 ```
 
@@ -106,13 +106,13 @@ $ yarn global add verdaccio
 
 Para activar el servicio, hay que lanzar el comando:
 
-```
+```sh
 $ verdaccio
 ```
 
 Este comando nos devolverá el path al archivo de configuración y el url para entrar a la web donde buscar los paquetes.
 
-```
+```sh
 $ verdaccio
   warn --- config file  - /Users/diego/.config/verdaccio/config.yaml
   warn --- http address - http://localhost:4873/ - verdaccio/2.4.0
