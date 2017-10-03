@@ -1,4 +1,4 @@
-## Trabajando con ES6
+## Trabajando con ES6 en módulos
 
 Por defecto `browserify` no transforma los archivos en la carpeta `node_modules`. Esta es la configuración por defecto del módulo. 
 
