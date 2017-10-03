@@ -20,6 +20,8 @@ Si no estamos logueados en nuestro servidor de npm, tenemos que loguearnos con n
 $ npm login
 ```
 
+<br>
+
 
 # Gestionar un paquete
 
@@ -68,6 +70,8 @@ Por defecto `npm publish` taguea los paquetes con **latest**. Para añadir un ta
 ```
 $ npm publish --tag <tag>
 ```
+
+<br>
 
 
 ***
