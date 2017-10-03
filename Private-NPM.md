@@ -2,8 +2,7 @@
 
 En este documento hablamos sobre como poder configurar nuestra máquina para trabajar con nuestro servidor privado de NPM <http://wampkg.wamdev.net:4873/> y todo lo relativo a su instalación y manejo.     
 
-<br><br>
-
+<br>
 
 
 ## Paquete
