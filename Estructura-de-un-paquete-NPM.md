@@ -1,10 +1,10 @@
-## Trabajando con ES6 en módulos
+## Working with ES6 modules
 
-Por defecto `browserify` no transforma los archivos en la carpeta `node_modules`. Esta es la configuración por defecto del módulo. 
+By default `browserify` does not transform files in the `node_modules` folder. This is the default browserify behavior.
 
-Una posible solución es añadir 
+A possible solution is to add:
 
-```
+```js
 {
   "browserify": {
     "transform": ["babelify"]
@@ -12,9 +12,9 @@ Una posible solución es añadir
 }
 ```
 
-En la raíz del `package.json` de todos los plugins que hagamos y queramos que se transpile el código. Si queremos, podemos especificar opciones en el código. Entonces podemos usar:
+to the root of all your modules `package.json` that you want to be transformed. If you'd like to specify options then you can use:
 
-```
+```js
 {
   "browserify": {
     "transform": [["babelify", { "presets": ["es2015"] }]]
@@ -22,13 +22,13 @@ En la raíz del `package.json` de todos los plugins que hagamos y queramos que s
 }
 ```
 
-Otra posible solución (¡Procede con cautela!) es lanzar `babelify` como una transformación [global](https://github.com/browserify/browserify#btransformtr-opts). Usando la opción `ignore` podemos reducir el número de archivos transformados:
+Another solution (proceed with caution!) is to run babelify as a [global](https://github.com/browserify/browserify#btransformtr-opts) transform. Use the babel [`ignore` option](http://babeljs.io/docs/usage/api/) to narrow the number of files transformed:
 
-```
+```js
 browserify().transform("babelify", {
   global: true,
   ignore: /\/node_modules\/(?!app\/)/
 });
 ```
 
-Este ejemplo muestra como podemos incluir el módulo `app` en `node_modules`. El flag `global` transforma todos los archivos y la expresión regular de `ignore` excluye todos los archivos dentro de `node_modules`excepto aquellos que están en `node_modules/app` (ya que `?!` buscará si el sufijo está ausente).
+The above example will result in a transform that also includes the app module in `node_modules`: the `global` flag transform all files, and the `ignore` regular expression then excludes all those in the `node_modules` directory except those that are in `node_modules/app` (since `?!` will match if the given suffix is absent).
