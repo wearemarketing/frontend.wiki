@@ -2,8 +2,6 @@
 
 Welcome to the frontend wiki!
 
-Aquí encontrarás un índice actualizado del Frontend wiki.
-
 
 ## Frontend
 
@@ -12,10 +10,10 @@ Aquí encontrarás un índice actualizado del Frontend wiki.
 * [Guidelines](https://github.com/wearemarketing/frontend/wiki/Style-guide)
 
 
-## Trabajando con NPM 
+## Working with NPM 
 
-* [Servidor privado de NPM](https://github.com/wearemarketing/frontend/wiki/Private-NPM)
-* [Crear paquetes de NPM](https://github.com/wearemarketing/frontend/wiki/Crear-paquetes-de-NPM)
+* [Private NPM server](https://github.com/wearemarketing/frontend/wiki/Private-NPM)
+* [Create NPM modules](https://github.com/wearemarketing/frontend/wiki/Crear-paquetes-de-NPM)
 * [NPM module Guidelines](https://github.com/wearemarketing/frontend/wiki/NPM-module-Guidelines)
 
 
