@@ -4,6 +4,30 @@ Working Working Working Working Working Working Working Working Working Working 
 <br>
 <br>
 
+## Tree
+
+Un ejemplo de estructura de carpetas (por perfilar).
+
+```
+.
++-- _dist
++-- _src
+|   +-- _js
+|   +-- _css
++-- _sandbox
+|   +-- _example
+|       +-- _js
+|       +-- _css
+|       +-- workflow.js
+|       +-- example.html
++-- .gitignore
++-- .npmignore
++-- workflow.js
++-- package.json
+```
+
+<br><br>
+
 
 ## Working with ES6 modules
 
