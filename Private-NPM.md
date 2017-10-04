@@ -58,6 +58,17 @@ En el caso de que se desloguee podemos usar el siguiente comando
 ```
 
 <br>
+
+
+
+## Interfaz gráfica
+
+Tenemos a nuestra disposición una interfaz gráfica donde podemos ver los paquetes que tenemos disponibles para nuestro usuario y sus readme. solo tenemos que entrar a <http://wampkg.wamdev.net:4873/> y loguearnos para tener acceso a todos los paquetes.
+
+
+
+
+<br>
 <br>
 
 
