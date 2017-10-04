@@ -57,6 +57,9 @@ $ npm version <new_version>
 $ npm publish
 ```
 
+Podemos listar todas las versiones de un paquete para poder tener un histórico. En (este enlace)[http://willi.am/blog/2015/07/17/viewing-all-versions-of-an-npm-package-including-pre-release/] podemos encontrar más información al respecto.
+
+
 ## Actualizar versión de NPM y de git en paralelo
 
 Podemos mantener un registro de nuestras versiones en git. Para ello, cuando tengamos el repositorio `up to date` lo que tendremos que hacer es actualizar el paquete como de costumbre (punto anterior). Al cambiar la versión de npm, el comando también ejecuta el comando `git tag v1.2.0 -am 1.2.0`, con lo que tagguea el repositorio. Lo único que tenemos que hacer es hacer push de los tags.
