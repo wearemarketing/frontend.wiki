@@ -75,7 +75,7 @@ Tendremos que entrar en el ssh y ejecutar `$ verdaccio`. Posiblemente aún no es
 
 ***
 
-## Instalación en local
+## Instalación en local (solo en caso de querer experimentar, no hace falta hacerlo)
 
 ### Prerequisites
 
