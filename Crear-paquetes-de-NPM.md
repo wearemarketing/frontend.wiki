@@ -65,7 +65,7 @@ Podemos mantener un registro de nuestras versiones en git. Para ello, cuando ten
 $ git push origin --tags
 ```
 
-## Usar tags
+## Usar y trabajar con tags
 
 Para añadir una versión especifica a alguno de tus paquetes puedes usar: 
 
@@ -78,6 +78,19 @@ Por defecto `npm publish` taguea los paquetes con **latest**. Para añadir un ta
 ```
 $ npm publish --tag <tag>
 ```
+
+Para saber cuales son las últimas versiones de cada uno de los tags asociados a un paquete podemos ejecutar:
+
+```
+$ npm dist-tag ls [<pkg>]
+```
+
+Y si lo que queremos es quitar un tag en concreto tenemos que usar el siguiente comando:
+
+```
+$ npm dist-tag rm <pkg> <tag>
+```
+
 
 <br>
 
