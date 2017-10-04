@@ -26,16 +26,14 @@ Un ejemplo de estructura de carpetas (por perfilar).
 +-- package.json
 ```
 
-<br><br>
-
+<br>
 
 ## NPM tags
 
 stable, beta, dev, canary.
 
 
-<br><br>
-
+<br>
 
 ## Git workflow
 
@@ -43,9 +41,7 @@ Ramas: igual que un proyecto
 Tags: equivale a la versión de NPM
 
 
-
-<br><br>
-
+<br>
 
 ## Working with ES6 modules
 
@@ -81,3 +77,10 @@ browserify().transform("babelify", {
 ```
 
 The above example will result in a transform that also includes the app module in `node_modules`: the `global` flag transform all files, and the `ignore` regular expression then excludes all those in the `node_modules` directory except those that are in `node_modules/app` (since `?!` will match if the given suffix is absent).
+
+
+<br>
+
+## Politica de autores
+
+Los autores serán nominales, aquel que cree el paquete y lo vaya a mantener pondrá su nombre. Siempre se puede poner a WAM como autor si se cree necesario.
