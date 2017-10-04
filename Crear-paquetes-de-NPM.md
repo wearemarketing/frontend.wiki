@@ -57,7 +57,7 @@ $ npm version <new_version>
 $ npm publish
 ```
 
-Podemos listar todas las versiones de un paquete para poder tener un histórico. En (este enlace)[http://willi.am/blog/2015/07/17/viewing-all-versions-of-an-npm-package-including-pre-release/] podemos encontrar más información al respecto.
+Podemos listar todas las versiones de un paquete para poder tener un histórico. En [este enlace](http://willi.am/blog/2015/07/17/viewing-all-versions-of-an-npm-package-including-pre-release/) podemos encontrar más información al respecto.
 
 
 ## Actualizar versión de NPM y de git en paralelo
