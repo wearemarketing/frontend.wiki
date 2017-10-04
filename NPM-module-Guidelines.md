@@ -29,6 +29,24 @@ Un ejemplo de estructura de carpetas (por perfilar).
 <br><br>
 
 
+## NPM tags
+
+stable, beta, dev, canary.
+
+
+<br><br>
+
+
+## Git workflow
+
+Ramas: igual que un proyecto
+Tags: equivale a la versión de NPM
+
+
+
+<br><br>
+
+
 ## Working with ES6 modules
 
 By default `browserify` does not transform files in the `node_modules` folder. This is the default browserify behavior.
