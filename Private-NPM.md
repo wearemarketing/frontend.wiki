@@ -1,6 +1,8 @@
 # Private NPM
 
-En este documento hablamos sobre como poder configurar nuestra máquina para trabajar con nuestro servidor privado de NPM <http://wampkg.wamdev.net:4873/> y todo lo relativo a su instalación y manejo.     
+En este documento hablamos sobre como poder configurar nuestra máquina para trabajar con nuestro servidor privado de NPM <http://wampkg.wamdev.net:4873/> y todo lo relativo a su instalación y manejo.
+
+Para poder trabajar en remoto sólo es necesaria la configuración y la creación del usuario. Si tenemos algún problema, podemos recurrir al apartado de FAQs, incluso ampliar el apartado. El último bloque de instalación en local no es necesario ya que sólo permite hacer pruebas en local. Sería necesario si se quisiese experimentar a nivel personal.
 
 <br>
 
