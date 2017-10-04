@@ -57,6 +57,14 @@ $ npm version <new_version>
 $ npm publish
 ```
 
+## Actualizar versión de NPM y de git en paralelo
+
+Podemos mantener un registro de nuestras versiones en git. Para ello, cuando tengamos el repositorio `up to date` lo que tendremos que hacer es actualizar el paquete como de costumbre (punto anterior). Al cambiar la versión de npm, el comando también ejecuta el comando `git tag v1.2.0 -am 1.2.0`, con lo que tagguea el repositorio. Lo único que tenemos que hacer es hacer push de los tags.
+
+```
+$ git push origin --tags
+```
+
 ## Usar tags
 
 Para añadir una versión especifica a alguno de tus paquetes puedes usar: 
