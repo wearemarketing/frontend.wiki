@@ -16,9 +16,11 @@ Un ejemplo de estructura de carpetas (por perfilar).
 |   +-- _css
 +-- _sandbox
 |   +-- _example
-|       +-- _js
-|       +-- _css
-|       +-- workflow.js
+|       +-- _img
+|       +-- _dist
+|       +-- _src
+|           +-- _js
+|           +-- _css
 |       +-- example.html
 +-- .gitignore
 +-- .npmignore
