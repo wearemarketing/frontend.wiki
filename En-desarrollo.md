@@ -289,3 +289,12 @@ The Mozilla Developer Network has a great article on [shorthand properties](http
 Avoid unnecessary nesting. Just because you can nest, doesn't mean you always should. Consider nesting only if you must scope styles to a parent and if there are multiple elements to be nested. Read [Nesting in Sass and Less](http://markdotto.com/2015/07/20/css-nesting/)
 
 
+
+
+
+***
+http://codeguide.co/
+https://github.com/twitter/recess/blob/master/lib/lint/strict-property-order.js#L36
+http://twitter.github.io/recess/
+https://github.com/jareware/css-architecture?utm_source=codropscollective#3-use-consistent-class-namespacing
+https://stylelint.io/
