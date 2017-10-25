@@ -93,7 +93,7 @@ Classes make for great reusable components, so they come first. Ids are more spe
 
 ## Syntax
 
-* Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
+* Use soft tabs with four spaces—they're the only way to guarantee code renders the same in any environment.
 * When grouping selectors, keep individual selectors to a single line.
 * Put spaces after `:` in property declarations.
 * Put spaces before `{` in rule declarations.
