@@ -16,3 +16,7 @@
 
 * [oh-my-zsh Cheatsheet](https://github.com/wearemarketing/frontend/wiki/ohmyzsh-Cheatsheet)
 * [Usefull commands](https://github.com/wearemarketing/frontend/wiki/Usefull-commands)
+
+## Documentación en desarrollo
+
+* [Guidelines V2](https://github.com/wearemarketing/frontend/wiki/En-desarrollo)
