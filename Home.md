@@ -7,7 +7,7 @@ Welcome to the frontend wiki!
 
 * [JS libraries](https://github.com/wearemarketing/frontend/wiki/Libraries)
 * [PostCSS](https://github.com/wearemarketing/frontend/wiki/postCSS)
-* [Guidelines](https://github.com/wearemarketing/frontend/wiki/Style-guide)
+* [Guidelines V1](https://github.com/wearemarketing/frontend/wiki/Style-guide)
 
 
 ## Working with NPM 
@@ -24,4 +24,4 @@ Welcome to the frontend wiki!
 
 ## Documentación en desarrollo
 
-* [Guidelines](https://github.com/wearemarketing/frontend/wiki/En-desarrollo)
+* [Guidelines V2](https://github.com/wearemarketing/frontend/wiki/En-desarrollo)
