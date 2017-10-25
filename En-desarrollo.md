@@ -128,7 +128,7 @@ Example:
 ```
 
 
-```twig
+```css
 /* Bad CSS */
 .selector, .selector-secondary, .selector[type=text] {
   padding:15px;
@@ -148,10 +148,28 @@ Example:
 }
 ```
 
+
 ## Formatting
+
 * Use hex color codes `#000` unless using `rgba()` in raw CSS (SCSS’ rgba() function is overloaded to accept hex colors as a param, e.g., rgba(#000, .5)).
 * Use `//` for comment blocks (instead of `/* */`).
 * Where allowed, avoid units for zero values, example: `margin: 0;` instead of `margin: 0px;`.
 * Use shorthand declarations to instances where you must explicitly set all the available values.
 * Avoid unnecessary zeros in decimal values, example: `opacity: .1;` instead of `opacity: 0.10;`.
 * The line-height property does not have units, we set it as a relative value, example: `line-height: 1.25;` instead of `line-height: 32px;`.
+
+
+## Declaration order
+
+Related property declarations should be grouped together following the order:
+
+1. Positioning
+2. Box model
+3. Typographic
+4. Visual
+
+Positioning comes first because it can remove an element from the normal flow of the document and override box model related styles. The box model comes next as it dictates a component's dimensions and placement.
+
+Everything else takes place inside the component or without impacting the previous two sections, and thus they come last.
+
+For a complete list of properties and their order, please see [Recess Order](https://github.com/twitter/recess/blob/master/lib/lint/strict-property-order.js#L36).
