@@ -293,8 +293,8 @@ Avoid unnecessary nesting. Just because you can nest, doesn't mean you always sh
 
 
 ***
-http://codeguide.co/
-https://github.com/twitter/recess/blob/master/lib/lint/strict-property-order.js#L36
-http://twitter.github.io/recess/
-https://github.com/jareware/css-architecture?utm_source=codropscollective#3-use-consistent-class-namespacing
-https://stylelint.io/
+* http://codeguide.co/
+* https://github.com/twitter/recess/blob/master/lib/lint/strict-property-order.js#L36
+* http://twitter.github.io/recess/
+* https://github.com/jareware/css-architecture?utm_source=codropscollective#3-use-consistent-class-namespacing
+* https://stylelint.io/
