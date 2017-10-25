@@ -6,8 +6,11 @@
 * If in doubt when deciding upon a style use existing common patterns.
 * You found something that is not in our style guide? Discuss it with your colleagues and add it below so everybody can take advantage!
 
+
 # HTML
+
 ## Syntax
+
 * Use soft tabs with a four space indent. they're the only way to guarantee code renders the same in any environment. Don't mix spaces and tabs!
 * Nested elements should be indented once (four spaces).
 * Always use double quotes, never single quotes, on attributes.
@@ -27,6 +30,7 @@
 </html>
 ```
 
+
 ## Markup
 
 * Strive to maintain HTML standards and semantics, but not at the expense of practicality. Use the least amount of markup with the fewest intricacies whenever possible.
@@ -43,6 +47,7 @@
 <a href="#" class="footer-link">This is a link</a>
 ```
 
+
 ## Attribute order
 
 HTML attributes should come in this particular order for easier reading of code.
@@ -56,30 +61,56 @@ HTML attributes should come in this particular order for easier reading of code.
 
 Classes make for great reusable components, so they come first. Ids are more specific and should be used sparingly (e.g., for in-page bookmarks), so they come second.
 
+```twig
+<a class="..." id="..." data-toggle="modal" href="#">
+    Example link
+</a>
+
+<input class="form-control" type="text">
+
+<img src="..." alt="...">
+```
+
 
 ## Comments
+
 * Never leave comments in code. If you need to remove a chunk of code delete it, you can recover it later using GIT.
 * One exception is when you need to describe a task to be completed by a backend. In that case highlight todos by using the keyword TODO only and append action items after a colon as in `TODO: action item`.
+
 ```twig
 {# TODO: add dynamic url to link #}
 ```
 
+
 ## Forms
+
 * Lean towards radio or checkbox lists instead of select menus.
 * Use labels, not placeholders.
 * Create semantic forms: `fieldset` and `legend` are your friends :)
 
+
 # CSS
-## Format
-* Use soft-tabs with a four space indent.
+
+## Syntax
+
+* Use soft tabs with two spaces—they're the only way to guarantee code renders the same in any environment.
+* When grouping selectors, keep individual selectors to a single line.
 * Put spaces after `:` in property declarations.
 * Put spaces before `{` in rule declarations.
-* Put line breaks between rulesets.
-* When grouping selectors, keep individual selectors to a single line.
 * Place closing braces of declaration blocks on a new line.
 * Each declaration should appear on its own line for more accurate error reporting.
+* Put line breaks between rulesets.
 * Add an empty line at the end of the file.
 * Use one level of indentation for each declaration.
+* End all declarations with a semi-colon. The last declaration's is optional, but your code is more error prone without it.
+* Comma-separated property values should include a space after each comma (e.g., `box-shadow`).
+* Don't include spaces after commas within `rgb()`, `rgba()`, `hsl()`, `hsla(`), or `rect()` values. This helps differentiate multiple color values (comma, no space) from multiple property values (comma with space).
+* Don't prefix property values or color parameters with a leading zero (e.g., `.5` instead of `0.5` and `-.5px` instead of `-0.5px`).
+* Lowercase all hex values, e.g., `#fff`. Lowercase letters are much easier to discern when scanning a document as they tend to have more unique shapes.
+* Use shorthand hex values where available, e.g., `#fff` instead of `#ffffff`.
+* Quote attribute values in selectors, e.g., `input[type="text"]`. They’re only optional in some cases, and it’s a good practice for consistency.
+* Avoid specifying units for zero values, e.g., `margin: 0;` instead of `margin: 0px;`.
+
 Example:
 
 ```CSS
@@ -93,6 +124,27 @@ Example:
 .camper-item--header {
     padding: 20px 0;
     border-bottom: 2px solid red;
+}
+```
+
+
+```twig
+/* Bad CSS */
+.selector, .selector-secondary, .selector[type=text] {
+  padding:15px;
+  margin:0px 0px 15px;
+  background-color:rgba(0, 0, 0, 0.5);
+  box-shadow:0px 1px 2px #CCC,inset 0 1px 0 #FFFFFF
+}
+
+/* Good CSS */
+.selector,
+.selector-secondary,
+.selector[type="text"] {
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: rgba(0,0,0,.5);
+  box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
 }
 ```
 
