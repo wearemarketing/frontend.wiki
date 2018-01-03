@@ -39,7 +39,26 @@ $ npm set registry "http://registry.npmjs.org"
 
 
 
+## Usar usuario universal
+
+Para poder acceder debemos loguearse con el usuario universal.
+
+Para loguearse:
+
+```sh
+$ npm login
+```
+
+En el caso de que se desloguee podemos usar el siguiente comando. Altamente recomendado hacerlo siempre.
+
+```sh
+ $ npm set always-auth true
+```
+
+
 ## Crear usuario
+
+Este caso es opcional y no recomendable para todos. El usuario universal permite leer y descargar todos los paquetes. Este tipo de usuario específico sirve para poder modificar paquetes. Crear un usuario específico no permite modificar paquetes directamente, este usuario tiene que pertenecer a un grupo de administradores en verdaccio.
 
 Para poder acceder debemos crear un usuario.
 
