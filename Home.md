@@ -2,7 +2,6 @@
 
 Welcome to the frontend wiki!
 
-
 ## Frontend
 
 * [JS libraries](https://github.com/wearemarketing/frontend/wiki/Libraries)
